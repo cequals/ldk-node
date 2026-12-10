@@ -27,6 +27,9 @@ workflows:
         - 'actions/setup-python@v4.9.1'
     '.github/workflows/rust.yml':
         - 'actions/checkout@v3.7.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v3.7.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/vss-integration.yml':
         - 'actions/checkout@v3.7.0'
         - 'actions/setup-java@v3.14.2'
@@ -82,6 +85,11 @@ dependencies:
         commit: 'sha1-ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5'
         owner_id: 44036562
         repo_id: 192625955
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'gradle/gradle-build-action@v2.12.0':
         ref: 'v2.12.0'
         commit: 'sha1-a8f75513eafdebd8141bd1cd4e30fcd194af8dfa'
