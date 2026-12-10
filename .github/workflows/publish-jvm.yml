@@ -48,7 +48,7 @@ jobs:
         uses: actions/checkout@v2.8.0
 
       - name: "Cache"
-        uses: actions/cache@v2
+        uses: actions/cache@v2.1.8
         with:
           path: |
             ~/.cargo/registry
